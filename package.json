@@ -14,7 +14,9 @@
     "build": "npm run build --workspace=api && npm run build --workspace=web",
     "db:up": "docker compose up -d",
     "db:down": "docker compose down",
-    "ci:checks": "npm run build"
+    "ci:checks": "npm run ci:api && npm run ci:web",
+    "ci:api": "npm run build --workspace=api",
+    "ci:web": "npm run build --workspace=web"
   },
   "engines": {
     "node": ">=20"

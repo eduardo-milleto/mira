@@ -1,10 +1,34 @@
 {
   "$schema": "https://turborepo.dev/schema.json",
   "tasks": {
-    "//#ci:checks": {
+    "//#ci:api": {
       "tags": [
         "ci",
         "ci:cpus:8"
+      ],
+      "inputs": [
+        "api/**",
+        "package.json",
+        "turbo.json",
+        "vercel.json",
+        "package-lock.json",
+        "!**/node_modules/**",
+        "!**/dist/**"
+      ]
+    },
+    "//#ci:web": {
+      "tags": [
+        "ci",
+        "ci:cpus:8"
+      ],
+      "inputs": [
+        "web/**",
+        "package.json",
+        "turbo.json",
+        "vercel.json",
+        "package-lock.json",
+        "!**/node_modules/**",
+        "!**/dist/**"
       ]
     }
   }
