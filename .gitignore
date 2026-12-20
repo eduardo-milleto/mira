@@ -31,3 +31,4 @@ api/prisma/*.db
 # misc
 coverage/
 .cache/
+.turbo/

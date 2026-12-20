@@ -1,0 +1,11 @@
+{
+  "ci": {
+    "bootstrapping": {
+      "resources": {
+        "vcpus": 8
+      },
+      "installEnv": {},
+      "installCommand": "npm ci --no-audit --no-fund"
+    }
+  }
+}
