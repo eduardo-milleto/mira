@@ -13,9 +13,14 @@
     "dev:web": "npm run dev --workspace=web",
     "build": "npm run build --workspace=api && npm run build --workspace=web",
     "db:up": "docker compose up -d",
-    "db:down": "docker compose down"
+    "db:down": "docker compose down",
+    "ci:checks": "npm run build"
   },
   "engines": {
     "node": ">=20"
-  }
+  },
+  "devDependencies": {
+    "turbo": "2.11.17"
+  },
+  "packageManager": "npm@11.11.0"
 }
